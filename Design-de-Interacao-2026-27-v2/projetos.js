@@ -30,16 +30,16 @@ const projects = [
     "img": "imagens/11.jpg"
   },
   {
-    "url": "https://somoscinema.netlify.app/",
-    "title": "Somos Cinema",
-    "author": "Inês Baltazar Vilhena",
-    "img": "imagens/10.jpg"
-  },
-  {
     "url": "https://olhosnaacessibilidade.netlify.app",
     "title": "Olhos na acessibilidade",
     "author": "Mariana Isabel Mendes",
     "img": "imagens/17.jpg"
+  },
+  {
+    "url": "https://somoscinema.netlify.app/",
+    "title": "Somos Cinema",
+    "author": "Inês Baltazar Vilhena",
+    "img": "imagens/10.jpg"
   },
   {
     "url": "https://sala-verde-arte-social.netlify.app",
@@ -66,6 +66,18 @@ const projects = [
     "img": "imagens/8.jpg"
   },
   {
+    "url": "https://amaredeixarir.netlify.app/",
+    "title": "Amar é Deixar Ir",
+    "author": "Mariana de Oliveira Trindade",
+    "img": "imagens/16.jpg"
+  },
+  {
+    "url": "https://6b1ecfed25de8fad7d4a046e--alemdarefeicao.netlify.app/",
+    "title": "Além da Refeição",
+    "author": "Diana Maria Flore",
+    "img": "imagens/6.jpg"
+  },
+  {
     "url": "https://em-jogo2.vercel.app",
     "title": "EM JOGO",
     "author": "Constança de Almeida Cardoso",
@@ -90,24 +102,6 @@ const projects = [
     "img": "imagens/22.jpg"
   },
   {
-    "url": "https://combine-project.netlify.app/",
-    "title": "COMBINE Project",
-    "author": "Nancy Lacerda Malta",
-    "img": "imagens/19.jpg"
-  },
-  {
-    "url": "https://amaredeixarir.netlify.app/",
-    "title": "Amar é Deixar Ir",
-    "author": "Mariana de Oliveira Trindade",
-    "img": "imagens/16.jpg"
-  },
-  {
-    "url": "https://6b1ecfed25de8fad7d4a046e--alemdarefeicao.netlify.app/",
-    "title": "Além da Refeição",
-    "author": "Diana Maria Flore",
-    "img": "imagens/6.jpg"
-  },
-  {
     "url": "https://a2023141312-cmd.github.io/cibersao/",
     "title": "Cibersão",
     "author": "Alyssa Sofia Almeida",
@@ -118,5 +112,11 @@ const projects = [
     "title": "Amor de Criança",
     "author": "Bruno Rafael Gomes",
     "img": "imagens/3.jpg"
+  },
+  {
+    "url": "https://combine-project.netlify.app/",
+    "title": "COMBINE Project",
+    "author": "Nancy Lacerda Malta",
+    "img": "imagens/19.jpg"
   }
 ];
