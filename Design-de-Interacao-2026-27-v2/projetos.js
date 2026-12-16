@@ -6,6 +6,12 @@ const projects = [
     "img": "imagens/14.jpg"
   },
   {
+    "url": "https://velvety-granita-a0511d.netlify.app/",
+    "title": "CulturarAcesso",
+    "author": "Eva Sofia Tavares",
+    "img": "imagens/7.jpg"
+  },
+  {
     "url": "https://atuaconta.netlify.app/",
     "title": "À Tua Conta!",
     "author": "Sara Catarina Azevedo",
@@ -16,12 +22,6 @@ const projects = [
     "title": "Terreno em dia",
     "author": "Catarina Gouveia de Almeida",
     "img": "imagens/4.jpg"
-  },
-  {
-    "url": "https://velvety-granita-a0511d.netlify.app/",
-    "title": "CulturarAcesso",
-    "author": "Eva Sofia Tavares",
-    "img": "imagens/7.jpg"
   },
   {
     "url": "https://pelomeuolhar.netlify.app/",
