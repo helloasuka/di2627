@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Design de Interação · NOVA FCSH · 2026/27</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:90%;max-width:1270px;background:#faf9f5;color:#191918;font:16px Arial,Helvetica,sans-serif;--blue:#284cec}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}a{color:inherit;text-decoration:none}button{border:none;background:none;padding:0}button:hover,a:hover{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:4px}header,.row,footer,.brand,.tools,.search{display:flex;align-items:center;gap:14px}header,.row,footer{justify-content:space-between}header{height:80px;border-bottom:1px solid #222}.brand{font-weight:bold;font-size:20px;letter-spacing:-.8px;gap:10px}.brand svg{width:37px}.year{font:14px monospace}footer{font-size:14px}
+.hero{position:relative;padding:clamp(44px,5vw,78px) 0 54px}h1{font-size:clamp(68px,8.65vw,124px);letter-spacing:-.083em;line-height:1;margin:0 0 26px;font-weight:600}em{font-family:Georgia,'Times New Roman',serif;color:var(--blue);font-weight:400;letter-spacing:-.072em;font-size:1.07em}.hero p{font-size:clamp(17px,1.42vw,21px);line-height:1.5;max-width:780px;width:100%;margin:0;letter-spacing:-.025em}
+.bar{border-top:1px solid #222;padding:24px 0}.bar h2{font-size:30px;letter-spacing:-1.4px;margin:0}.search{gap:9px;border:1px solid #c9c8c3;border-radius:30px;padding:11px 16px}.search input{padding:0;border:none;background:none;width:200px;font-size:14px}.search:focus-within{border-color:var(--blue)}.search input:focus{outline:none}.tools button{padding:9px;border-radius:7px;display:grid;place-items:center}.tools{gap:5px}.tools button[aria-pressed=true]{background:#e5e9ff;color:var(--blue)}.tools label{margin-right:12px}
+#gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 26px}article a{display:block}
+#gallery:not(.list) article a{height:100%;border:1px solid #deded9;border-radius:16px;overflow:hidden;background:white;box-shadow:0 3px 8px #1f223108;transition:box-shadow .2s,border-color .2s}
+#gallery:not(.list) article a:is(:hover,:focus-visible){border-color:#8699f7;box-shadow:0 7px 22px #202d6a17}
+#gallery:not(.list) .shot{border-radius:0;border:0;border-bottom:1px solid #eee}
+#gallery:not(.list) .row{padding:18px 16px 21px;align-items:flex-start;gap:8px}
+#gallery:not(.list) h3{font-size:clamp(19px,1.52vw,22px);line-height:1.16;letter-spacing:-.036em;text-wrap:balance}
+#gallery:not(.list) article p{font-size:15px;line-height:1.35;margin-top:8px}
+#gallery:not(.list) .arrow{width:32px;height:32px;border-color:#d5d5d2}
+#gallery:not(.list) .arrow svg{width:18px;height:18px}
+#gallery:not(.list) article a:hover .arrow{border-color:var(--blue)}
+.shot{aspect-ratio:1348/926;overflow:hidden;border-radius:13px;border:1px solid #0001;background:#eee}.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .35s}a:hover img{transform:scale(1.025)}article .row{padding-top:17px}h3{margin:0;font-size:clamp(23px,2.1vw,32px);letter-spacing:-.05em;overflow-wrap:anywhere}article p{margin:6px 0 0;color:#565653}.arrow{display:grid;place-items:center;width:45px;height:45px;flex-shrink:0;border-radius:100%;border:1px solid currentColor;font-size:26px}a:hover .arrow{color:white;background:var(--blue)}#gallery.list{display:block}.list a{display:flex;align-items:center;gap:20px;padding:15px 0;border-top:1px solid #ccc}.list .shot{width:17%}.list .row{flex:1;padding:0}footer{margin:72px 0 30px;padding-top:20px;border-top:1px solid}.contact{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.contact:hover{text-decoration-thickness:2px}
+@media(max-width:1050px){#gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px}}
+@media(max-width:800px){#gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.hero p{width:100%}h1{font-size:8.7vw}.bar h2{font-size:26px}}
+@media(max-width:680px){header{height:67px}.brand{font-size:16px;gap:5px}.brand svg{width:28px}.year,.row{gap:9px}.hero{padding:39px 0 30px}h1{font-size:14vw;line-height:.96;margin-bottom:21px}em{display:block}.hero p{width:100%;font-size:16px}.bar{flex-wrap:wrap;gap:16px;padding:20px 0}.tools{width:100%}.search{flex:1;min-width:0}.search input{width:100%;min-width:0}.list .shot{display:none}.list h3{font-size:21px}footer{font-size:12px}article .row{padding-top:12px}.arrow{width:38px;height:38px}}
+@media(max-width:540px){#gallery{grid-template-columns:1fr;gap:28px}#gallery:not(.list) h3{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.shot img{transition:none}}
+</style></head>
+<body id="top">
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true" fill="#284cec"><path d="M0 0a20 20 0 0 1 20 20H0zm20 20A20 20 0 0 1 40 0v20zM0 20h20A20 20 0 0 1 0 40zm20 0h20v20a20 20 0 0 1-20-20"/></svg>NOVA FCSH</div><div class="row"><span class="year">2026/27</span></div></header>
+<main><section class="hero"><h1>Design de <em>Interação</em></h1>
+<p>Sites criados pelos estudantes da Licenciatura em Ciências da Comunicação na unidade curricular de Design de Interação, lecionada por <a class="contact" href="mailto:carlanave@fcsh.unl.pt" title="Enviar email a Carla Nave">Carla Nave</a> na NOVA FCSH.</p>
+</section>
+<div class="row bar"><h2>Projetos</h2>
+<div class="tools"><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" aria-label="Pesquisar por projeto ou autor" placeholder="Pesquisar projeto ou autor"></label>
+<button id="grid" aria-pressed="true" aria-label="Grelha"><svg width="20" height="20" fill="currentColor"><path d="M1 1h8v8H1zm10 0h8v8h-8zM1 11h8v8H1zm10 0h8v8h-8z"/></svg></button>
+<button id="list" aria-pressed="false" aria-label="Lista"><svg width="20" height="20" stroke="currentColor" stroke-width="2"><path d="M1 4h18M1 10h18M1 16h18"/></svg></button></div></div>
+<div id="gallery" aria-live="polite"></div></main>
+<footer><span>Design de Interação · 2026/27</span><a href="#top">Voltar ao topo ↑</a></footer>
+
+<script src="projetos.js"></script>
+<script>
+const $=id=>document.getElementById(id),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+
+function render(){
+ const g=$('gallery');g.replaceChildren();
+ for(const p of projects){
+ if(!norm(p.title+' '+p.author).includes(norm($('query').value.trim())))continue;
+ const card=document.createElement('article');
+ card.innerHTML='<a target="_blank" rel="noopener noreferrer"><div class="shot"><img alt=""></div><div class="row"><div><h3></h3><p></p></div><span class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div></a>';
+ const a=card.firstChild;a.href=p.url;a.setAttribute('aria-label',p.title+' · '+p.author+' — abrir site num novo separador');a.title='Abrir site num novo separador';
+ const img=a.querySelector('img');img.loading=g.childElementCount<2?'eager':'lazy';img.src=p.img;a.querySelector('h3').textContent=p.title;a.querySelector('p').textContent=p.author;g.append(card)}
+ 
+ if(!g.childElementCount)g.textContent=projects.length?'Não encontrámos projetos para esta pesquisa.':'Ainda não há projetos na galeria.'
+}
+$('query').oninput=render;
+for(const id of ['list','grid'])$(id).onclick=()=>{$('gallery').classList.toggle('list',id==='list');for(const mode of ['list','grid'])$(mode).setAttribute('aria-pressed',mode===id)};
+render()
+</script>
+</body></html>
