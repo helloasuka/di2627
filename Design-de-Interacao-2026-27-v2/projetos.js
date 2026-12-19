@@ -30,7 +30,7 @@ const projects = [
     "img": "imagens/11.jpg"
   },
   {
-    "url": "https://olhosnaacessibilidade.netlify.app",
+    "url": "https://olhos-na-acessibilidade-home-page.netlify.app/",
     "title": "Olhos na acessibilidade",
     "author": "Mariana Isabel Mendes",
     "img": "imagens/17.jpg"
