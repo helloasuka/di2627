@@ -6,10 +6,10 @@ const projects = [
     "img": "imagens/14.jpg"
   },
   {
-    "url": "https://velvety-granita-a0511d.netlify.app/",
+    "url": "https://culturaracesso.netlify.app/",
     "title": "CulturarAcesso",
     "author": "Eva Sofia Tavares",
-    "img": "imagens/7.jpg"
+    "img": "imagens/7.jpg?v=20261229b"
   },
   {
     "url": "https://atuaconta.netlify.app/",
@@ -21,7 +21,7 @@ const projects = [
     "url": "https://terrenoemdia.netlify.app/",
     "title": "Terreno em dia",
     "author": "Catarina Gouveia de Almeida",
-    "img": "imagens/4.jpg"
+    "img": "imagens/4.jpg?v=20261229b"
   },
   {
     "url": "https://pelomeuolhar.netlify.app/",
@@ -75,7 +75,7 @@ const projects = [
     "url": "https://a2026134109-ux.github.io/untoldtalesquiz/index.html",
     "title": "The Untold Tales",
     "author": "Gabriel Vieira da Silva",
-    "img": "imagens/8.jpg"
+    "img": "imagens/8.jpg?v=20261229b"
   },
   {
     "url": "https://amaredeixarir.netlify.app/",
@@ -84,22 +84,22 @@ const projects = [
     "img": "imagens/16.jpg"
   },
   {
-    "url": "https://6b1ecfed25de8fad7d4a046e--alemdarefeicao.netlify.app/",
+    "url": "https://alemdarefeicao.netlify.app/",
     "title": "Além da Refeição",
     "author": "Diana Maria Flore",
-    "img": "imagens/6.jpg"
+    "img": "imagens/6.jpg?v=20261229b"
   },
   {
-    "url": "https://em-jogo2.vercel.app",
+    "url": "https://emjogo.vercel.app/",
     "title": "EM JOGO",
     "author": "Constança de Almeida Cardoso",
-    "img": "imagens/5.jpg"
+    "img": "imagens/5.jpg?v=20261229b"
   },
   {
-    "url": "https://para-la-das-quatro-linhas.netlify.app/",
+    "url": "https://paraladasquatrolinhas2026.netlify.app/",
     "title": "Para lá das Quatro Linhas",
     "author": "Maria Beatriz Costa",
-    "img": "imagens/13.jpg"
+    "img": "imagens/13.jpg?v=20261229b"
   },
   {
     "url": "https://sarasousa2024128776.github.io/Onde-Casa/",
