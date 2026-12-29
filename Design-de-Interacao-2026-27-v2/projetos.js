@@ -36,6 +36,18 @@ const projects = [
     "img": "imagens/17.jpg"
   },
   {
+    "url": "https://artedenaofazernada.netlify.app/",
+    "title": "A arte de não fazer nada",
+    "author": "Maria Costa Reis",
+    "img": "imagens/15.jpg"
+  },
+  {
+    "url": "https://joyful-faloodeh-13ac76.netlify.app/",
+    "title": "O Diário de uma T-Shirt de 5€",
+    "author": "Tyani Gouveris Senhorães",
+    "img": "imagens/22.jpg?v=20261229"
+  },
+  {
     "url": "https://somoscinema.netlify.app/",
     "title": "Somos Cinema",
     "author": "Inês Baltazar Vilhena",
@@ -94,12 +106,6 @@ const projects = [
     "title": "Onde é Casa?",
     "author": "Sara Maria de Sousa",
     "img": "imagens/21.jpg"
-  },
-  {
-    "url": "https://joyful-faloodeh-13ac76.netlify.app/",
-    "title": "O Diário de uma T-Shirt de 5€",
-    "author": "Tyani Gouveris Senhorães",
-    "img": "imagens/22.jpg"
   },
   {
     "url": "https://a2023141312-cmd.github.io/cibersao/",
